@@ -1,0 +1,28 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #fbf0f0;
+}
+.container {
+    width: 300px;
+    background: linear-gradient( #0f48f4);
+    padding: 20px;
+    border-radius: 20px;
+    margin: 30px auto;
+    text-align: center;
+    color: white;
+}
+.container h2 {
+    margin-bottom: 20px;
+    font-size: 22px;
+    font-weight: bold;
+}
+.box {
+    background: #ffffff;
+    color: #333;
+    margin: 15px 0;
+    padding: 15px;
+    border-radius: 10px;
+}
+.box h1, .box h2 {
+    margin: 10px 0 0 0;
+}
